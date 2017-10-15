@@ -1,6 +1,8 @@
 Spinal Adjustments are known by many other names. This approach is known as spinal manipulation that enables the joints to slightly move from their regular position. Because of the prospective risks related to spinal manipulation, higher quality randomized controlled trials are essential to ascertain the clinical function of spinal manipulation.
 
-![whiplash](https://i.imgur.com/1PBDCb3.jpg)A [Jacksonville chiropractic adjustment](https://github.com/chiropractor482/nearme/wiki) can be achieved with the hands or an exceptional device. Spinal manipulation also seems to work in addition to conventional treatments like applying heat, employing a firm mattress, and taking pain-relieving medications. It presents spinal manipulation in a terrific format with a good deal of instructor feedback and encouragement. There are various forms of spinal manipulation with over 100 named techniques.
+![whiplash](https://i.imgur.com/1PBDCb3.jpg)
+
+A [Jacksonville chiropractic adjustment](https://github.com/chiropractor482/nearme/wiki) can be achieved with the hands or an exceptional device. Spinal manipulation also seems to work in addition to conventional treatments like applying heat, employing a firm mattress, and taking pain-relieving medications. It presents spinal manipulation in a terrific format with a good deal of instructor feedback and encouragement. There are various forms of spinal manipulation with over 100 named techniques.
 
 Spinal manipulation is the most frequently used integrative medicine technique. While it may relieve neck or back pain in many cases, the pain-relieving effects may not always be long-lasting. It is crucial to realize that spinal manipulation and adjustments aren't synonymous.
 Key Pieces of Spinal Manipulation
